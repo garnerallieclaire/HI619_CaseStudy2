@@ -40,7 +40,7 @@ This project focuses on analyzing and improving relational database structures f
 - Transformed the relation into BCNF and 4NF
 - Designed normalized tables for shipment tracking and logistics
 
-### Part 3: Real-World Data Modeling (Chapter 4)
+### Part 3: Real-World Data Modeling 
 - Evaluated spreadsheet-based shipment and item data
 - Identified data issues including:
   - Multivalue and multicolumn problems
